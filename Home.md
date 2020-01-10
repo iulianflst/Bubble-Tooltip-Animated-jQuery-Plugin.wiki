@@ -19,3 +19,6 @@ In this jQuery plugin is included and a wordpress pluginversion( you can view a 
 Any question/problems will be solved in no more then 8hours
 
 The zip file contains: documentation, example, the main.js file and a compressed javascript version.
+
+If you would like to support this on patreon: 
+https://www.patreon.com/Flesteriulian
